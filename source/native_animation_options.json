@@ -1,0 +1,353 @@
+﻿[
+    {
+        "Name":  "360 Flip",
+        "Address":  13693864496,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 49 1C E2 6A 59 D3 B6 00 00 00 00 00 00 00 00"
+    },
+    {
+        "Name":  "360 Hardflip",
+        "Address":  13693865264,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 49 1C E4 37 7A 50 47 7F 6D 46 D8 00 00 00 00"
+    },
+    {
+        "Name":  "360 Inward Heelflip",
+        "Address":  13693865648,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 49 1C E5 75 7C 91 EE 48 C7 86 B7 7F 6D 46 D8"
+    },
+    {
+        "Name":  "360 Pop Shuvit",
+        "Address":  13693864112,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 49 1C EC 79 65 BF 3A 5D 95 57 C4 00 00 00 00"
+    },
+    {
+        "Name":  "Dark Late FS Shuvit",
+        "Address":  13693889584,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 51 96 E9 90 DD 3F 24 92 56 40 04 96 72 B7 60"
+    },
+    {
+        "Name":  "Dark Late Heelflip",
+        "Address":  13693888816,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 51 96 E9 90 DD 3F 24 92 57 9B AC 4E 5C F8 90"
+    },
+    {
+        "Name":  "Dark Late Kickflip",
+        "Address":  13693888432,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 51 96 E9 90 DD 3F 24 92 5A 34 F7 4E 5C F8 90"
+    },
+    {
+        "Name":  "Dark Late Shuvit",
+        "Address":  13693889200,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 51 96 E9 90 DD 3F 24 92 52 E6 A4 96 72 B7 60"
+    },
+    {
+        "Name":  "Default",
+        "Address":  0,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  ""
+    },
+    {
+        "Name":  "FS 360 Pop Shuvit",
+        "Address":  13693864304,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 53 A5 83 08 09 C9 A0 96 72 BC E9 00 00 00 00"
+    },
+    {
+        "Name":  "FS Pop Shuvit",
+        "Address":  13693862960,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 53 A8 D9 7E 75 4E 6F 92 51 68 58 00 00 00 00"
+    },
+    {
+        "Name":  "Hardflip",
+        "Address":  13693863728,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 54 F0 42 4E 5C FE 19 00 00 00 00 00 00 00 00"
+    },
+    {
+        "Name":  "Heelflip",
+        "Address":  13693900336,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 55 04 EC 4E 5C FE 21 75 FB 36 18 00 00 00 00"
+    },
+    {
+        "Name":  "Inward Heelflip",
+        "Address":  13693863920,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 56 10 A9 86 09 C2 7C 4E 5C FE 19 00 00 00 00"
+    },
+    {
+        "Name":  "Kickflip",
+        "Address":  13693899568,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 57 9E 37 4E 5C FE 21 75 FB 36 18 00 00 00 00"
+    },
+    {
+        "Name":  "Laser Flip",
+        "Address":  13693864880,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 58 49 C9 86 4C D6 3D 33 F3 5C 20 00 00 00 00"
+    },
+    {
+        "Name":  "Late Backfoot Heelflip",
+        "Address":  13693640304,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  13965355198,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 58 49 EF B0 45 84 EC 48 C7 86 B7 7A CA D9 C0"
+    },
+    {
+        "Name":  "Late Backfoot Kickflip",
+        "Address":  13693640112,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  13965355305,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 58 49 EF B0 45 84 EF 5B 6B 2F BF 7A CA D9 C0"
+    },
+    {
+        "Name":  "Late FS Shuvit",
+        "Address":  13693640688,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  13965337336,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 58 49 EF B0 D4 63 EC 96 62 25 A0 00 00 00 00"
+    },
+    {
+        "Name":  "Late Heelflip",
+        "Address":  13693639920,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  13965337422,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 58 49 EF B1 07 D0 18 6A 59 01 60 00 00 00 00"
+    },
+    {
+        "Name":  "Late Kickflip",
+        "Address":  13693639728,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  13965337504,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 58 49 EF B1 6A 91 3A 6A 59 01 60 00 00 00 00"
+    },
+    {
+        "Name":  "Late Shuvit",
+        "Address":  13693640496,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  13965337572,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 58 49 EF B0 55 1F AC 96 62 25 A0 00 00 00 00"
+    },
+    {
+        "Name":  "Nollie 360 Flip",
+        "Address":  13693872752,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 5A 85 63 06 C8 F4 1D 33 F3 5C 20 00 00 00 00"
+    },
+    {
+        "Name":  "Nollie 360 Hardflip",
+        "Address":  13693873520,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 5A 85 63 06 FF 91 5C 6A 59 D3 B6 00 00 00 00"
+    },
+    {
+        "Name":  "Nollie 360 Inward Heel",
+        "Address":  13693873904,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 5A 85 63 07 2A 60 B2 44 68 0F 78 6A 59 D3 B6"
+    },
+    {
+        "Name":  "Nollie 360 Pop Shuvit",
+        "Address":  13693872368,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 5A 85 63 08 09 C9 A0 96 72 BC E9 00 00 00 00"
+    },
+    {
+        "Name":  "Nollie FS 360 Pop Shuvit",
+        "Address":  13693872560,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 5A 87 41 13 C4 45 C0 8B 4D 52 18 B0 1C 31 90"
+    },
+    {
+        "Name":  "Nollie FS Pop Shuvit",
+        "Address":  13693871216,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 5A 87 41 7D FC AF 9F 99 97 80 D6 00 00 00 00"
+    },
+    {
+        "Name":  "Nollie Hardflip",
+        "Address":  13693871984,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 5A 87 7B 86 08 3D E4 B0 1C 31 90 00 00 00 00"
+    },
+    {
+        "Name":  "Nollie Heelflip",
+        "Address":  13693916976,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 5A 87 7F 49 A1 59 84 B1 2F A4 A6 00 00 00 00"
+    },
+    {
+        "Name":  "Nollie Inward Heelflip",
+        "Address":  13693872176,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 5A 87 AE 9D 4F D3 63 49 A1 59 84 B0 1C 31 90"
+    },
+    {
+        "Name":  "Nollie Kickflip",
+        "Address":  13693916208,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 5A 87 F5 40 0F 77 B4 B1 2F A4 A6 00 00 00 00"
+    },
+    {
+        "Name":  "Nollie Laser Flip",
+        "Address":  13693873136,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 5A 88 13 8A EB 02 07 7F 6D 46 D8 00 00 00 00"
+    },
+    {
+        "Name":  "Nollie Pop Shuvit",
+        "Address":  13693870832,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 5A 88 B9 7E 75 4E 6F 92 51 68 58 00 00 00 00"
+    },
+    {
+        "Name":  "Nollie Varial Heelflip",
+        "Address":  13693871792,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 5A 89 8F 86 A3 23 4B 49 A1 59 84 B0 1C 31 90"
+    },
+    {
+        "Name":  "Nollie Varial Kickflip",
+        "Address":  13693871600,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 5A 89 8F 86 A3 23 C1 40 0F 77 B4 B0 1C 31 90"
+    },
+    {
+        "Name":  "Pop Shuvit",
+        "Address":  13693862576,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 5B F1 BD 58 F8 22 75 33 F3 5C 20 00 00 00 00"
+    },
+    {
+        "Name":  "Varial Heelflip",
+        "Address":  13693863536,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 60 A9 17 36 BE BC 9C 4E 5C FE 19 00 00 00 00"
+    },
+    {
+        "Name":  "Varial Kickflip",
+        "Address":  13693863344,
+        "Tag":  "Flip Trick",
+        "TrickNameAddr":  0,
+        "Speed":  0,
+        "SelectedAnim":  0,
+        "DefaultAnimBytes":  "3D 60 A9 17 36 C1 55 E7 4E 5C FE 19 00 00 00 00"
+    }
+]
